@@ -74,7 +74,16 @@ Thumbs.db
 # ---- Celery ----
 celerybeat-schedule
 celerybeat.pid
+
+# ---- Node / Frontend (React + Vite) ----
+node_modules/
+dist-ssr/
+.vite/
+*.local
+
+# ---- Generated reports / local scratch files ----
+report.md
+report.json
 test.py
 sample.py
 sample.md
-report.md
