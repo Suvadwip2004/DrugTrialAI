@@ -1,0 +1,295 @@
+{
+    "studies": [
+        {
+            "protocolSection": {
+                "identificationModule": {
+                    "nctId": "NCT03862859",
+                    "briefTitle": "The Danish Warfarin-Dialysis Study - Safety and Efficacy of Warfarin in Patients With Atrial Fibrillation on Dialysis"
+                },
+                "statusModule": {
+                    "overallStatus": "RECRUITING"
+                },
+                "conditionsModule": {
+                    "conditions": [
+                        "Atrial Fibrillation and Flutter",
+                        "Stroke",
+                        "Major Bleed",
+                        "End-stage Renal Disease"
+                    ]
+                },
+                "designModule": {
+                    "phases": [
+                        "PHASE4"
+                    ]
+                },
+                "armsInterventionsModule": {
+                    "interventions": [
+                        {
+                            "name": "Warfarin"
+                        }
+                    ]
+                },
+                "eligibilityModule": {
+                    "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients \u226518 years on chronic dialysis due to end-stage renal disease\n* Non-valvular paroxysmal, persistent, or permanent atrial fibrillation OR non-treated (for \\>2 months) prevalent paroxysmal, persistent or permanent atrial fibrillation as documented by an electrocardiogram or an episode of \u226530 seconds on Holter monitor, or episodes \u2265 6 minutes on event recorders or any other recording device.\n* Competence to understand the study rationale, including potential risks and benefits associated with treatment, necessary for written informed consent.\n\nExclusion Criteria:\n\n* CHA2DS2-VASc Score \u22641\n* Other indications for oral anticoagulation treatment (pulmonary embolism \\< 6 months, deep vein thrombosis \\<3 months, mechanical heart valve prosthesis) irrespective of whether treatment is implemented\n* Ongoing dual antiplatelet treatment\n* Malignancy (with exception of non-melanoma skin cancer) with recent \\< 1 year, ongoing, or planned curative, or palliative chemo- , radiation-, and/or scheduled surgical therapy\n* Endoscopy with gastrointestinal ulcer \\<1 month\n* Esophageal varices\n* Autoimmune og genetic coagulation disorders\n* Congenital alactasia, Lapp Lactase deficiency or glucose-galactose malabsorption\n* Pending spinal tap\n* Cerebrovascular malformations\n* Arterial aneurysms\n* Ulcers or wounds (Wagner grad \\>1)\n* Bacterial endocarditis \\< 3 months\n* Active bleeding contraindicating anticoagulation\n* Any non-elective and/or non-ambulant surgery \\<7 days\n* Cerebral hemorrhage \\<4 weeks\n* Thrombocytopenia (platelet count \\<100 \u00d7 109/L) \\<30 days.\n* Severe liver insufficiency (spontaneous international normalized ratio \\>1.5) \\<30 days.\n* Known intolerance to warfarin\n* Use of hypericum perforatum / St. John's Wort\n* Uncontrolled hypertension (repeat blood pressure \\>180/110 mmhg) \\< 30 days\n* Uncontrolled hyperthyroidism (thyroid-stimulating hormone \\<0.1\u03bcIU/mL) \\<30 days\n* Pregnancy or lactation\n* Participation in other ongoing intervention trials adjudged to influence study outcomes",
+                    "sex": "ALL",
+                    "minimumAge": "18 Years"
+                },
+                "contactsLocationsModule": {
+                    "locations": [
+                        {
+                            "country": "Denmark"
+                        },
+                        {
+                            "country": "Denmark"
+                        },
+                        {
+                            "country": "Denmark"
+                        },
+                        {
+                            "country": "Denmark"
+                        },
+                        {
+                            "country": "Denmark"
+                        },
+                        {
+                            "country": "Denmark"
+                        },
+                        {
+                            "country": "Denmark"
+                        },
+                        {
+                            "country": "Denmark"
+                        },
+                        {
+                            "country": "Denmark"
+                        },
+                        {
+                            "country": "Denmark"
+                        },
+                        {
+                            "country": "Denmark"
+                        },
+                        {
+                            "country": "Denmark"
+                        },
+                        {
+                            "country": "Denmark"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "protocolSection": {
+                "identificationModule": {
+                    "nctId": "NCT06401616",
+                    "briefTitle": "Can Patients With Atrial Fibrillation Safely Discontinue Anticoagulant Therapy After Cardiac Surgery? (ATLAAC)"
+                },
+                "statusModule": {
+                    "overallStatus": "RECRUITING"
+                },
+                "conditionsModule": {
+                    "conditions": [
+                        "Atrial Fibrillation",
+                        "Left Atrial Appendage Absent",
+                        "Anticoagulant Adverse Reaction"
+                    ]
+                },
+                "designModule": {
+                    "phases": [
+                        "PHASE4"
+                    ]
+                },
+                "armsInterventionsModule": {
+                    "interventions": [
+                        {
+                            "name": "OAC will be discontinued for the duration of the trial"
+                        }
+                    ]
+                },
+                "eligibilityModule": {
+                    "eligibilityCriteria": "Inclusion Criteria:\n\n* Age \\> 18 years\n* Previously undergone any type of cardiac surgical procedure including any type of surgical LAA closure (use of any of the following techniques; amputation and suture closure, stapler closure, non-amputating suture closure or closure with an approved surgical occlusion device (e.g. AtriClip)) according to the NationalPatient Register (NPR), the Danish Heart Registry (DHR) or the Western Danish Heart Registry (WDHR) from January 1st 2010 til 3 months prior to inclusion in the project.\n* Documented history of paroxysmal, persistent, or permanent atrial fibrillation or atrial flutter according to the electronic patient record\n* Informed consent\n\nExclusion Criteria:\n\n* Not receiving OAC (warfarin/DOAC)\n* Patient specific conditions requiring OAC (e.g.mechanical valve, previous pulmonary embolism)\n* Renal impairment (estimated glomerular filtration rate \\< 30)\n* Allergy to contrast media\n* Pregnancy or breastfeeding",
+                    "sex": "ALL",
+                    "minimumAge": "18 Years"
+                },
+                "contactsLocationsModule": {
+                    "locations": [
+                        {
+                            "country": "Denmark"
+                        },
+                        {
+                            "country": "Denmark"
+                        },
+                        {
+                            "country": "Denmark"
+                        },
+                        {
+                            "country": "Denmark"
+                        },
+                        {
+                            "country": "Denmark"
+                        },
+                        {
+                            "country": "Denmark"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "protocolSection": {
+                "identificationModule": {
+                    "nctId": "NCT06402851",
+                    "briefTitle": "Vitamin K AntagonISt, Factor Xa Inhibitor or No Anticoagulation in Atrial Fibrillation and DIalytic End-stage Renal DiseasE (VISIONAIRE)"
+                },
+                "statusModule": {
+                    "overallStatus": "RECRUITING"
+                },
+                "conditionsModule": {
+                    "conditions": [
+                        "Atrium; Fibrillation",
+                        "Chronic Kidney Diseases"
+                    ]
+                },
+                "designModule": {
+                    "phases": [
+                        "PHASE4"
+                    ]
+                },
+                "armsInterventionsModule": {
+                    "interventions": [
+                        {
+                            "name": "Anticoagulant Oral"
+                        }
+                    ]
+                },
+                "eligibilityModule": {
+                    "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients with clinical atrial fibrillation or flutter (persistent, paroxysmal or permanent);\n* CHA2DS2-Vasc \u2265 2 points (\u2265 3 if female);\n* Chronic kidney disease with estimated glomerular filtration rate (eGFR) \u2264 15 ml/min/1.73 m2 by the CKD-EPI equation (confirmed by two lab results at least 3 months apart) or on chronic renal replacement therapy (Of note: number of patients included in no renal replacement therapy stratum will be capped at around 30% from the total study population).\n\nExclusion Criteria:\n\n* Active bleeding or severe bleeding \\< 1 month;\n* Prior kidney transplantation;\n* Refusal de provide consent\n* Severe chronic liver disease (Child C);\n* Other indication of oral anticoagulation (e.g.,: venous thromboembolism or pulmonary embolism);\n* Prior intracranial hemorrhage;\n* Bleeding disorder (other than uremia);\n* Platelet count \\< 50,000 / mm3 ;\n* Pregnancy or breastfeeding;\n* Mechanical valvar prosthesis;\n* Moderate to severe mitral stenosis;\n* Need for antithrombotic drugs other than single antiplatelet agents, or need for dual antiplatelet therapy with aspirin plus an ADP receptor blocker;\n* Any comorbidity beyond CKD and CV disease (e.g., metastatic cancer) which, in the investigator\u00b4s opinion, may impact survival in 12 months.",
+                    "sex": "ALL",
+                    "minimumAge": "18 Years"
+                },
+                "contactsLocationsModule": {
+                    "locations": [
+                        {
+                            "country": "Brazil"
+                        },
+                        {
+                            "country": "Brazil"
+                        },
+                        {
+                            "country": "Brazil"
+                        },
+                        {
+                            "country": "Brazil"
+                        },
+                        {
+                            "country": "Brazil"
+                        },
+                        {
+                            "country": "Brazil"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "protocolSection": {
+                "identificationModule": {
+                    "nctId": "NCT05204212",
+                    "briefTitle": "Left Atrial Appendage Closure in Patients With Non-valvular Atrial Fibrillation and End-stage Chronic KIDNEY Disease"
+                },
+                "statusModule": {
+                    "overallStatus": "RECRUITING"
+                },
+                "conditionsModule": {
+                    "conditions": [
+                        "Non-valvular Atrial Fibrillation (NVAF): Paroxysmal, Persistent, Permanent"
+                    ]
+                },
+                "designModule": {
+                    "phases": [
+                        "NA"
+                    ]
+                },
+                "armsInterventionsModule": {
+                    "interventions": [
+                        {
+                            "name": "Left Atrial Appendage closure"
+                        }
+                    ]
+                },
+                "eligibilityModule": {
+                    "eligibilityCriteria": "Inclusion Criteria:\n\n* Age \u2265 18 years\n* Ability to give informed consent\n* Documented NVAF (paroxysmal, persistent, or permanent)\n* CHA2DS2VASc risk score \u22652\n* Chronic kidney disease KDOQI stage 5 (eGFR \\<15 ml/min/1.73m2) with or without hemodialysis\n\nExclusion Criteria:\n\n* Absolute contraindication to aspirin and/or clopidogrel\n* Comorbidities other than AF requiring chronic (N)OAC therapy e.g. mechanical heart valve prosthesis\n* Present LAA thrombus\n* Mobile aortic atheroma\n* Age \u226418 years\n* Patients presenting with pregnancy\n* Patients without informed consent\n* Participation in another trial\n* Expected life expectancy \\<2 years",
+                    "sex": "ALL",
+                    "minimumAge": "18 Years"
+                },
+                "contactsLocationsModule": {
+                    "locations": [
+                        {
+                            "country": "Germany"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "protocolSection": {
+                "identificationModule": {
+                    "nctId": "NCT06844227",
+                    "briefTitle": "Perioperative Anticoagulant Use for Surgery Evaluation -Virtual Visit (PAUSE-Virtual)"
+                },
+                "statusModule": {
+                    "overallStatus": "RECRUITING"
+                },
+                "conditionsModule": {
+                    "conditions": [
+                        "Atrial Fibrillation (AF)"
+                    ]
+                },
+                "designModule": {},
+                "armsInterventionsModule": {},
+                "eligibilityModule": {
+                    "eligibilityCriteria": "Inclusion Criteria:\n\n* Age 18 years of age or older with AF/flutter (chronic, persistent, paroxysmal) that requires anticoagulation\n* Receiving warfarin, with a target international normalized ratio (INR) range of 2.0-3.0, or a DOAC, comprising one of the following regimens: apixaban, 2.5 mg or 5 mg bid; edoxaban, 30 mg or 60 mg daily; dabigatran, 110 mg or 150 mg bid; or rivaroxaban, 15 mg or 20 mg daily\n* Require an elective (planned, non-urgent) surgery or invasive medical or surgical procedure\n\nExclusion Criteria:\n\n* Indication for anticoagulation is not AF/flutter (e.g., mechanical heart valve, VTE, other)\n* Non-standard anticoagulant regimen used (e.g., warfarin INR 3-4, rivaroxaban 2.5 mg bid)\n* In DOAC users only: creatinine clearance \\<25 mL/min (that preclude DOAC use)\n* Cognitive impairment or psychiatric illness (that precludes reliable contact during follow-up)\n* Unable or unwilling to provide consent for virtual care (in-person care will be provided)\n* Previous participation in this study for an elective surgery/procedure",
+                    "sex": "ALL",
+                    "minimumAge": "18 Years",
+                    "maximumAge": "100 Years"
+                },
+                "contactsLocationsModule": {
+                    "locations": [
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "United States"
+                        },
+                        {
+                            "country": "Canada"
+                        },
+                        {
+                            "country": "Canada"
+                        },
+                        {
+                            "country": "Canada"
+                        },
+                        {
+                            "country": "Canada"
+                        },
+                        {
+                            "country": "Canada"
+                        },
+                        {
+                            "country": "Greece"
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "nextPageToken": "ZVNj7o2Elu8o3lpwX9765OytmpOQJJxtZfin3vIfkA"
+}

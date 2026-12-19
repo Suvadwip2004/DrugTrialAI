@@ -1,0 +1,798 @@
+{
+    "text": "Warfarin is an anticoagulant used to prevent blood clots, e.g. in patients with A-fib. It works by inhibiting vitamin K-dependent clotting factors (approx. 5.0 mg/day dosing). Amoxicillin is a penicillin-class antibiotic commonly used for bacterial infections, including those caused by Dr. Fleming's famously discovered mold-derived compounds. When taken together, amoxicillin may alter gut flora responsible for vitamin K synthesis. This can potentiate the anticoagulant effect of warfarin, increasing INR and bleeding risk. Clinicians should monitor INR more frequently when these drugs are co-administered. ",
+    "sents": [
+        {
+            "start": 0,
+            "end": 86
+        },
+        {
+            "start": 87,
+            "end": 155
+        },
+        {
+            "start": 156,
+            "end": 175
+        },
+        {
+            "start": 176,
+            "end": 344
+        },
+        {
+            "start": 345,
+            "end": 434
+        },
+        {
+            "start": 435,
+            "end": 526
+        },
+        {
+            "start": 527,
+            "end": 610
+        }
+    ],
+    "tokens": [
+        {
+            "id": 0,
+            "start": 0,
+            "end": 8,
+            "dep": "nsubj",
+            "head": 1
+        },
+        {
+            "id": 1,
+            "start": 9,
+            "end": 11,
+            "dep": "ROOT",
+            "head": 1
+        },
+        {
+            "id": 2,
+            "start": 12,
+            "end": 14,
+            "dep": "det",
+            "head": 3
+        },
+        {
+            "id": 3,
+            "start": 15,
+            "end": 28,
+            "dep": "attr",
+            "head": 1
+        },
+        {
+            "id": 4,
+            "start": 29,
+            "end": 33,
+            "dep": "acl",
+            "head": 3
+        },
+        {
+            "id": 5,
+            "start": 34,
+            "end": 36,
+            "dep": "aux",
+            "head": 6
+        },
+        {
+            "id": 6,
+            "start": 37,
+            "end": 44,
+            "dep": "xcomp",
+            "head": 4
+        },
+        {
+            "id": 7,
+            "start": 45,
+            "end": 50,
+            "dep": "compound",
+            "head": 8
+        },
+        {
+            "id": 8,
+            "start": 51,
+            "end": 56,
+            "dep": "dobj",
+            "head": 6
+        },
+        {
+            "id": 9,
+            "start": 56,
+            "end": 57,
+            "dep": "punct",
+            "head": 3
+        },
+        {
+            "id": 10,
+            "start": 58,
+            "end": 62,
+            "dep": "advmod",
+            "head": 11
+        },
+        {
+            "id": 11,
+            "start": 63,
+            "end": 65,
+            "dep": "prep",
+            "head": 1
+        },
+        {
+            "id": 12,
+            "start": 66,
+            "end": 74,
+            "dep": "pobj",
+            "head": 11
+        },
+        {
+            "id": 13,
+            "start": 75,
+            "end": 79,
+            "dep": "prep",
+            "head": 12
+        },
+        {
+            "id": 14,
+            "start": 80,
+            "end": 81,
+            "dep": "compound",
+            "head": 16
+        },
+        {
+            "id": 15,
+            "start": 81,
+            "end": 82,
+            "dep": "punct",
+            "head": 16
+        },
+        {
+            "id": 16,
+            "start": 82,
+            "end": 85,
+            "dep": "pobj",
+            "head": 13
+        },
+        {
+            "id": 17,
+            "start": 85,
+            "end": 86,
+            "dep": "punct",
+            "head": 1
+        },
+        {
+            "id": 18,
+            "start": 87,
+            "end": 89,
+            "dep": "nsubj",
+            "head": 19
+        },
+        {
+            "id": 19,
+            "start": 90,
+            "end": 95,
+            "dep": "ROOT",
+            "head": 19
+        },
+        {
+            "id": 20,
+            "start": 96,
+            "end": 98,
+            "dep": "prep",
+            "head": 19
+        },
+        {
+            "id": 21,
+            "start": 99,
+            "end": 109,
+            "dep": "pcomp",
+            "head": 20
+        },
+        {
+            "id": 22,
+            "start": 110,
+            "end": 117,
+            "dep": "nmod",
+            "head": 27
+        },
+        {
+            "id": 23,
+            "start": 118,
+            "end": 119,
+            "dep": "npadvmod",
+            "head": 25
+        },
+        {
+            "id": 24,
+            "start": 119,
+            "end": 120,
+            "dep": "punct",
+            "head": 25
+        },
+        {
+            "id": 25,
+            "start": 120,
+            "end": 129,
+            "dep": "amod",
+            "head": 27
+        },
+        {
+            "id": 26,
+            "start": 130,
+            "end": 138,
+            "dep": "compound",
+            "head": 27
+        },
+        {
+            "id": 27,
+            "start": 139,
+            "end": 146,
+            "dep": "dobj",
+            "head": 21
+        },
+        {
+            "id": 28,
+            "start": 147,
+            "end": 148,
+            "dep": "punct",
+            "head": 21
+        },
+        {
+            "id": 29,
+            "start": 148,
+            "end": 154,
+            "dep": "intj",
+            "head": 21
+        },
+        {
+            "id": 30,
+            "start": 154,
+            "end": 155,
+            "dep": "punct",
+            "head": 19
+        },
+        {
+            "id": 31,
+            "start": 156,
+            "end": 159,
+            "dep": "nummod",
+            "head": 34
+        },
+        {
+            "id": 32,
+            "start": 160,
+            "end": 162,
+            "dep": "punct",
+            "head": 34
+        },
+        {
+            "id": 33,
+            "start": 162,
+            "end": 163,
+            "dep": "punct",
+            "head": 34
+        },
+        {
+            "id": 34,
+            "start": 163,
+            "end": 166,
+            "dep": "compound",
+            "head": 35
+        },
+        {
+            "id": 35,
+            "start": 167,
+            "end": 173,
+            "dep": "ROOT",
+            "head": 35
+        },
+        {
+            "id": 36,
+            "start": 173,
+            "end": 174,
+            "dep": "punct",
+            "head": 35
+        },
+        {
+            "id": 37,
+            "start": 174,
+            "end": 175,
+            "dep": "punct",
+            "head": 35
+        },
+        {
+            "id": 38,
+            "start": 176,
+            "end": 187,
+            "dep": "nsubj",
+            "head": 39
+        },
+        {
+            "id": 39,
+            "start": 188,
+            "end": 190,
+            "dep": "ROOT",
+            "head": 39
+        },
+        {
+            "id": 40,
+            "start": 191,
+            "end": 192,
+            "dep": "det",
+            "head": 44
+        },
+        {
+            "id": 41,
+            "start": 193,
+            "end": 203,
+            "dep": "compound",
+            "head": 43
+        },
+        {
+            "id": 42,
+            "start": 203,
+            "end": 204,
+            "dep": "punct",
+            "head": 43
+        },
+        {
+            "id": 43,
+            "start": 204,
+            "end": 209,
+            "dep": "compound",
+            "head": 44
+        },
+        {
+            "id": 44,
+            "start": 210,
+            "end": 220,
+            "dep": "attr",
+            "head": 39
+        },
+        {
+            "id": 45,
+            "start": 221,
+            "end": 229,
+            "dep": "advmod",
+            "head": 46
+        },
+        {
+            "id": 46,
+            "start": 230,
+            "end": 234,
+            "dep": "acl",
+            "head": 44
+        },
+        {
+            "id": 47,
+            "start": 235,
+            "end": 238,
+            "dep": "prep",
+            "head": 46
+        },
+        {
+            "id": 48,
+            "start": 239,
+            "end": 248,
+            "dep": "amod",
+            "head": 49
+        },
+        {
+            "id": 49,
+            "start": 249,
+            "end": 259,
+            "dep": "pobj",
+            "head": 47
+        },
+        {
+            "id": 50,
+            "start": 259,
+            "end": 260,
+            "dep": "punct",
+            "head": 49
+        },
+        {
+            "id": 51,
+            "start": 261,
+            "end": 270,
+            "dep": "prep",
+            "head": 49
+        },
+        {
+            "id": 52,
+            "start": 271,
+            "end": 276,
+            "dep": "pobj",
+            "head": 51
+        },
+        {
+            "id": 53,
+            "start": 277,
+            "end": 283,
+            "dep": "acl",
+            "head": 52
+        },
+        {
+            "id": 54,
+            "start": 284,
+            "end": 286,
+            "dep": "agent",
+            "head": 53
+        },
+        {
+            "id": 55,
+            "start": 287,
+            "end": 290,
+            "dep": "compound",
+            "head": 56
+        },
+        {
+            "id": 56,
+            "start": 291,
+            "end": 298,
+            "dep": "poss",
+            "head": 63
+        },
+        {
+            "id": 57,
+            "start": 298,
+            "end": 300,
+            "dep": "case",
+            "head": 56
+        },
+        {
+            "id": 58,
+            "start": 301,
+            "end": 309,
+            "dep": "advmod",
+            "head": 59
+        },
+        {
+            "id": 59,
+            "start": 310,
+            "end": 320,
+            "dep": "amod",
+            "head": 63
+        },
+        {
+            "id": 60,
+            "start": 321,
+            "end": 325,
+            "dep": "npadvmod",
+            "head": 62
+        },
+        {
+            "id": 61,
+            "start": 325,
+            "end": 326,
+            "dep": "punct",
+            "head": 62
+        },
+        {
+            "id": 62,
+            "start": 326,
+            "end": 333,
+            "dep": "amod",
+            "head": 63
+        },
+        {
+            "id": 63,
+            "start": 334,
+            "end": 343,
+            "dep": "pobj",
+            "head": 54
+        },
+        {
+            "id": 64,
+            "start": 343,
+            "end": 344,
+            "dep": "punct",
+            "head": 39
+        },
+        {
+            "id": 65,
+            "start": 345,
+            "end": 349,
+            "dep": "advmod",
+            "head": 66
+        },
+        {
+            "id": 66,
+            "start": 350,
+            "end": 355,
+            "dep": "advcl",
+            "head": 71
+        },
+        {
+            "id": 67,
+            "start": 356,
+            "end": 364,
+            "dep": "advmod",
+            "head": 66
+        },
+        {
+            "id": 68,
+            "start": 364,
+            "end": 365,
+            "dep": "punct",
+            "head": 71
+        },
+        {
+            "id": 69,
+            "start": 366,
+            "end": 377,
+            "dep": "nsubj",
+            "head": 71
+        },
+        {
+            "id": 70,
+            "start": 378,
+            "end": 381,
+            "dep": "aux",
+            "head": 71
+        },
+        {
+            "id": 71,
+            "start": 382,
+            "end": 387,
+            "dep": "ROOT",
+            "head": 71
+        },
+        {
+            "id": 72,
+            "start": 388,
+            "end": 391,
+            "dep": "compound",
+            "head": 73
+        },
+        {
+            "id": 73,
+            "start": 392,
+            "end": 397,
+            "dep": "dobj",
+            "head": 71
+        },
+        {
+            "id": 74,
+            "start": 398,
+            "end": 409,
+            "dep": "amod",
+            "head": 73
+        },
+        {
+            "id": 75,
+            "start": 410,
+            "end": 413,
+            "dep": "prep",
+            "head": 74
+        },
+        {
+            "id": 76,
+            "start": 414,
+            "end": 421,
+            "dep": "compound",
+            "head": 77
+        },
+        {
+            "id": 77,
+            "start": 422,
+            "end": 423,
+            "dep": "compound",
+            "head": 78
+        },
+        {
+            "id": 78,
+            "start": 424,
+            "end": 433,
+            "dep": "pobj",
+            "head": 75
+        },
+        {
+            "id": 79,
+            "start": 433,
+            "end": 434,
+            "dep": "punct",
+            "head": 71
+        },
+        {
+            "id": 80,
+            "start": 435,
+            "end": 439,
+            "dep": "nsubj",
+            "head": 82
+        },
+        {
+            "id": 81,
+            "start": 440,
+            "end": 443,
+            "dep": "aux",
+            "head": 82
+        },
+        {
+            "id": 82,
+            "start": 444,
+            "end": 454,
+            "dep": "ROOT",
+            "head": 82
+        },
+        {
+            "id": 83,
+            "start": 455,
+            "end": 458,
+            "dep": "det",
+            "head": 85
+        },
+        {
+            "id": 84,
+            "start": 459,
+            "end": 472,
+            "dep": "amod",
+            "head": 85
+        },
+        {
+            "id": 85,
+            "start": 473,
+            "end": 479,
+            "dep": "dobj",
+            "head": 82
+        },
+        {
+            "id": 86,
+            "start": 480,
+            "end": 482,
+            "dep": "prep",
+            "head": 85
+        },
+        {
+            "id": 87,
+            "start": 483,
+            "end": 491,
+            "dep": "pobj",
+            "head": 86
+        },
+        {
+            "id": 88,
+            "start": 491,
+            "end": 492,
+            "dep": "punct",
+            "head": 82
+        },
+        {
+            "id": 89,
+            "start": 493,
+            "end": 503,
+            "dep": "advcl",
+            "head": 82
+        },
+        {
+            "id": 90,
+            "start": 504,
+            "end": 507,
+            "dep": "dobj",
+            "head": 89
+        },
+        {
+            "id": 91,
+            "start": 508,
+            "end": 511,
+            "dep": "cc",
+            "head": 90
+        },
+        {
+            "id": 92,
+            "start": 512,
+            "end": 520,
+            "dep": "amod",
+            "head": 93
+        },
+        {
+            "id": 93,
+            "start": 521,
+            "end": 525,
+            "dep": "conj",
+            "head": 90
+        },
+        {
+            "id": 94,
+            "start": 525,
+            "end": 526,
+            "dep": "punct",
+            "head": 82
+        },
+        {
+            "id": 95,
+            "start": 527,
+            "end": 537,
+            "dep": "nsubj",
+            "head": 97
+        },
+        {
+            "id": 96,
+            "start": 538,
+            "end": 544,
+            "dep": "aux",
+            "head": 97
+        },
+        {
+            "id": 97,
+            "start": 545,
+            "end": 552,
+            "dep": "ROOT",
+            "head": 97
+        },
+        {
+            "id": 98,
+            "start": 553,
+            "end": 556,
+            "dep": "dobj",
+            "head": 97
+        },
+        {
+            "id": 99,
+            "start": 557,
+            "end": 561,
+            "dep": "advmod",
+            "head": 100
+        },
+        {
+            "id": 100,
+            "start": 562,
+            "end": 572,
+            "dep": "advmod",
+            "head": 97
+        },
+        {
+            "id": 101,
+            "start": 573,
+            "end": 577,
+            "dep": "advmod",
+            "head": 104
+        },
+        {
+            "id": 102,
+            "start": 578,
+            "end": 583,
+            "dep": "det",
+            "head": 103
+        },
+        {
+            "id": 103,
+            "start": 584,
+            "end": 589,
+            "dep": "nsubj",
+            "head": 104
+        },
+        {
+            "id": 104,
+            "start": 590,
+            "end": 593,
+            "dep": "advcl",
+            "head": 97
+        },
+        {
+            "id": 105,
+            "start": 594,
+            "end": 596,
+            "dep": "acomp",
+            "head": 104
+        },
+        {
+            "id": 106,
+            "start": 596,
+            "end": 597,
+            "dep": "acomp",
+            "head": 104
+        },
+        {
+            "id": 107,
+            "start": 597,
+            "end": 609,
+            "dep": "acomp",
+            "head": 104
+        },
+        {
+            "id": 108,
+            "start": 609,
+            "end": 610,
+            "dep": "punct",
+            "head": 97
+        }
+    ]
+}

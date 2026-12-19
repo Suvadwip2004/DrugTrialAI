@@ -1,0 +1,220 @@
+{
+  "drugs": [
+    "Warfarin",
+    "Amoxicillin"
+  ],
+  "condition": "Atrial Fibrillation",
+  "interaction_analysis": [
+    {
+      "drug_a": "Warfarin",
+      "drug_b": "Amoxicillin",
+      "rxcui_a": "11289",
+      "rxcui_b": "723",
+      "interaction_found": true,
+      "severity": "minor",
+      "mechanism": "Amoxicillin and oral anticoagulants may increase the prolongation of prothrombin time.",
+      "description": "Taking amoxicillin with oral anticoagulants may prolong prothrombin time, which can increase the risk of bleeding.",
+      "evidence": "Abnormal prolongation of prothrombin time (increased international normalized ratio [INR]) has been reported in patients receiving amoxicillin and oral anticoagulants.",
+      "source": "openfda+llm",
+      "confidence": 0.8
+    }
+  ],
+  "risk_assessment": {
+    "composite_risk_score": 3.5,
+    "risk_level": "moderate",
+    "hard_stop": false,
+    "contributing_factors": [
+      "Age 68 is an independent risk factor (\u226565)",
+      "Renal function: moderate_impairment"
+    ],
+    "explanation": "The risk score of 3.5 is based on the presence of two identified risk factors: Age 68 is an independent risk factor (\u226565) and Renal function: moderate_impairment. This combination of factors contributes to a moderate risk level."
+  },
+  "matching_trials": [
+    {
+      "nct_id": "NCT05353140",
+      "title": "LAAO Versus NOAC in Patients with AF and PCI",
+      "status": "RECRUITING",
+      "phase": [
+        "NA"
+      ],
+      "conditions": [
+        "Atrial Fibrillation",
+        "Percutaneous Coronary Intervention"
+      ],
+      "interventions": [
+        "The WATCHMAN/WATCHMAN FLX device",
+        "Rivaroxaban + Clopidogre",
+        "Aspirin + Clopidogrel"
+      ],
+      "eligibility_criteria": "Inclusion Criteria:\n\n1. Successful PCI for unstable angina or CCS\n2. Non-valvular atrial \ufb01brillation\n3. Concomitant at least one of the following conditions: congestive heart failure, hypertension, \u226565yrs, diabetes, previous stroke, TIA or thromboembolism\n4. Eligible for long-term novel oral anti-coagulation (NOAC) therapy\n5. Able to understand and provide informed consent and comply with all study procedures/medications\n\nExclusion Criteria:\n\nPatients who meet any of the following criteria will be disqualified from participation in the study:\n\nClinical exclusion criteria:\n\n1. Under the age of 18\n2. Unable to give informed consent or currently participating in another trial and not yet at its primary endpoint\n3. Patient is a woman who is pregnant or nursing (a pregnancy test must be performed within 7 days prior to the index procedure in women of child-bearing potential according to local practice)\n4. Concurrent medical condition with a life expectancy of less than 3 years\n5. Haemodynamical unstable\n6. Known contraindication to medications such as heparin, antiplatelet or anticoagulation drugs, or contrast\n7. PCI for ST-elevation myocardial infarction (STEMI) or non-ST-elevation myocardial infarction (NSTEMI), or experienced a peri-procedural myocardial infarction (MI) caused by PCI\n8. Known contraindication to LAAO or LAAO is not required\n9. Comorbidities other than atrial \ufb01brillation that required long term use of anticoagulation (such as implanted a mechanical valve)\n10. The patient had or is planning to have any cardiac (excluding the current PCI procedure) or non-cardiac interventional or surgical procedure within 30 days prior to or 60 days after the WATCHMAN device implant (e.g., cardioversion, ablation, cataract surgery)\n11. Ongoing overt bleeding\n12. Previous stroke/TIA within 30 days of enrolment\n13. Symptomatic carotid artery disease\n14. Severe renal insufficiency (CrCl\u226430ml/min)\n\nImaging Exclusion Criteria:\n\n1. Left atrial appendage (LAA) thrombus\n2. High risk patent foramen ovale or atrial septal defect requiring invasive treatment\n3. Anatomical unsuitable for LAAO\n4. Rheumatic heart valve disease, mitral valve stenosis (valve area \\<1.5cm2)",
+      "min_age": "18 Years",
+      "max_age": null,
+      "sex": "ALL",
+      "eligibility_match_score": 0.5,
+      "reason": "The patient's renal function is a concern for exclusion criterion 14 (Severe renal insufficiency), but the patient's age and other conditions do not clearly indicate eligibility. Further evaluation is needed.",
+      "potential_concerns": "Severe renal insufficiency (CrCl\u226430ml/min)"
+    },
+    {
+      "nct_id": "NCT05204212",
+      "title": "Left Atrial Appendage Closure in Patients With Non-valvular Atrial Fibrillation and End-stage Chronic KIDNEY Disease",
+      "status": "RECRUITING",
+      "phase": [
+        "NA"
+      ],
+      "conditions": [
+        "Non-valvular Atrial Fibrillation (NVAF): Paroxysmal, Persistent, Permanent"
+      ],
+      "interventions": [
+        "Left Atrial Appendage closure"
+      ],
+      "eligibility_criteria": "Inclusion Criteria:\n\n* Age \u2265 18 years\n* Ability to give informed consent\n* Documented NVAF (paroxysmal, persistent, or permanent)\n* CHA2DS2VASc risk score \u22652\n* Chronic kidney disease KDOQI stage 5 (eGFR \\<15 ml/min/1.73m2) with or without hemodialysis\n\nExclusion Criteria:\n\n* Absolute contraindication to aspirin and/or clopidogrel\n* Comorbidities other than AF requiring chronic (N)OAC therapy e.g. mechanical heart valve prosthesis\n* Present LAA thrombus\n* Mobile aortic atheroma\n* Age \u226418 years\n* Patients presenting with pregnancy\n* Patients without informed consent\n* Participation in another trial\n* Expected life expectancy \\<2 years",
+      "min_age": "18 Years",
+      "max_age": null,
+      "sex": "ALL",
+      "eligibility_match_score": 0.5,
+      "reason": "Patient's age (68) is within the inclusion criteria, but renal function is not specified as KDOQI stage 5, which is required. Potential concerns: exclusion criteria not fully met due to unclear renal function classification.",
+      "potential_concerns": ""
+    },
+    {
+      "nct_id": "NCT06401616",
+      "title": "Can Patients With Atrial Fibrillation Safely Discontinue Anticoagulant Therapy After Cardiac Surgery? (ATLAAC)",
+      "status": "RECRUITING",
+      "phase": [
+        "PHASE4"
+      ],
+      "conditions": [
+        "Atrial Fibrillation",
+        "Left Atrial Appendage Absent",
+        "Anticoagulant Adverse Reaction"
+      ],
+      "interventions": [
+        "OAC will be discontinued for the duration of the trial"
+      ],
+      "eligibility_criteria": "Inclusion Criteria:\n\n* Age \\> 18 years\n* Previously undergone any type of cardiac surgical procedure including any type of surgical LAA closure (use of any of the following techniques; amputation and suture closure, stapler closure, non-amputating suture closure or closure with an approved surgical occlusion device (e.g. AtriClip)) according to the NationalPatient Register (NPR), the Danish Heart Registry (DHR) or the Western Danish Heart Registry (WDHR) from January 1st 2010 til 3 months prior to inclusion in the project.\n* Documented history of paroxysmal, persistent, or permanent atrial fibrillation or atrial flutter according to the electronic patient record\n* Informed consent\n\nExclusion Criteria:\n\n* Not receiving OAC (warfarin/DOAC)\n* Patient specific conditions requiring OAC (e.g.mechanical valve, previous pulmonary embolism)\n* Renal impairment (estimated glomerular filtration rate \\< 30)\n* Allergy to contrast media\n* Pregnancy or breastfeeding",
+      "min_age": "18 Years",
+      "max_age": null,
+      "sex": "ALL",
+      "eligibility_match_score": 0.5,
+      "reason": "Patient's renal function is moderate impairment, which may trigger exclusion criteria. However, the eligibility criteria text is somewhat vague regarding the specific OAC requirements for patients with renal impairment.",
+      "potential_concerns": "Renal impairment (estimated glomerular filtration rate < 30)"
+    },
+    {
+      "nct_id": "NCT03862859",
+      "title": "The Danish Warfarin-Dialysis Study - Safety and Efficacy of Warfarin in Patients With Atrial Fibrillation on Dialysis",
+      "status": "RECRUITING",
+      "phase": [
+        "PHASE4"
+      ],
+      "conditions": [
+        "Atrial Fibrillation and Flutter",
+        "Stroke",
+        "Major Bleed",
+        "End-stage Renal Disease"
+      ],
+      "interventions": [
+        "Warfarin"
+      ],
+      "eligibility_criteria": "Inclusion Criteria:\n\n* Patients \u226518 years on chronic dialysis due to end-stage renal disease\n* Non-valvular paroxysmal, persistent, or permanent atrial fibrillation OR non-treated (for \\>2 months) prevalent paroxysmal, persistent or permanent atrial fibrillation as documented by an electrocardiogram or an episode of \u226530 seconds on Holter monitor, or episodes \u2265 6 minutes on event recorders or any other recording device.\n* Competence to understand the study rationale, including potential risks and benefits associated with treatment, necessary for written informed consent.\n\nExclusion Criteria:\n\n* CHA2DS2-VASc Score \u22641\n* Other indications for oral anticoagulation treatment (pulmonary embolism \\< 6 months, deep vein thrombosis \\<3 months, mechanical heart valve prosthesis) irrespective of whether treatment is implemented\n* Ongoing dual antiplatelet treatment\n* Malignancy (with exception of non-melanoma skin cancer) with recent \\< 1 year, ongoing, or planned curative, or palliative chemo- , radiation-, and/or scheduled surgical therapy\n* Endoscopy with gastrointestinal ulcer \\<1 month\n* Esophageal varices\n* Autoimmune og genetic coagulation disorders\n* Congenital alactasia, Lapp Lactase deficiency or glucose-galactose malabsorption\n* Pending spinal tap\n* Cerebrovascular malformations\n* Arterial aneurysms\n* Ulcers or wounds (Wagner grad \\>1)\n* Bacterial endocarditis \\< 3 months\n* Active bleeding contraindicating anticoagulation\n* Any non-elective and/or non-ambulant surgery \\<7 days\n* Cerebral hemorrhage \\<4 weeks\n* Thrombocytopenia (platelet count \\<100 \u00d7 109/L) \\<30 days.\n* Severe liver insufficiency (spontaneous international normalized ratio \\>1.5) \\<30 days.\n* Known intolerance to warfarin\n* Use of hypericum perforatum / St. John's Wort\n* Uncontrolled hypertension (repeat blood pressure \\>180/110 mmhg) \\< 30 days\n* Uncontrolled hyperthyroidism (thyroid-stimulating hormone \\<0.1\u03bcIU/mL) \\<30 days\n* Pregnancy or lactation\n* Participation in other ongoing intervention trials adjudged to influence study outcomes",
+      "min_age": "18 Years",
+      "max_age": null,
+      "sex": "ALL",
+      "eligibility_match_score": 0.5,
+      "reason": "The patient's renal function is not specified as chronic dialysis, and the provided renal function category 'moderate_impairment' is not explicitly mentioned in the eligibility criteria. Therefore, the patient's eligibility status cannot be determined with certainty.",
+      "potential_concerns": ""
+    },
+    {
+      "nct_id": "NCT07441382",
+      "title": "Catheter Ablation Plus LAAO Versus Anticoagulation in Frail Elderly Patients With Atrial Fibrillation",
+      "status": "RECRUITING",
+      "phase": [
+        "NA"
+      ],
+      "conditions": [
+        "Atrial Fibrillation (AF)",
+        "Stroke",
+        "Hemorrhage",
+        "Frailty",
+        "Atrial Appendage",
+        "Catheter Ablation",
+        "Anticoagulants"
+      ],
+      "interventions": [
+        "catheter ablation combined with LAAO (Left Atrial Appendage Occlusion)",
+        "Atrial Fibrillation Radiofrequency Ablation Only"
+      ],
+      "eligibility_criteria": "Inclusion Criteria: (1) Age \u2265 75 years. (2) Confirmed diagnosis of non-valvular atrial fibrillation (paroxysmal or persistent). (3) CHA2DS2-VASc score \u2265 3 (high risk of stroke) . (4) Procedure-related criteria: Sequential Group: Participants who have received catheter ablation for non-valvular AF within 90 to 180 days prior to randomization. One-stop Group: Participants who are scheduled to undergo clinically indicated catheter ablation within 10 days after randomization. (5) Judged by the investigator to be able to tolerate the defined antithrombotic drug regimen. (6) Suitable to undergo Transesophageal Echocardiography (TEE) or Pulmonary Vein Computed Tomography (CT). (7) Able and willing to sign the written informed consent form. (8) Willing to return for all scheduled follow-up visits and examinations. Exclusion Criteria: (1) Presence of thrombus in the left atrium or left atrial appendage identified on preoperative imaging (echocardiogram, pulmonary vein CT, etc). (2) Major bleeding event (per ISTH definition) within 14 days prior to randomization. Participants must be excluded if clinical sequelae persist or if interventions for the bleeding source are planned/pending, regardless of the time elapsed since the event. (3) Requirement for long-term oral anticoagulation (OAC) for reasons other than stroke risk reduction in AF (e.g., underlying hypercoagulable state) that would prevent OAC discontinuation post-device implantation. (4) Any cardiac or major non-cardiac intervention/surgery (excluding AF ablation and cardioversion) performed within 30 days prior to, or scheduled within 60 days after randomization. This includes but is not limited to Percutaneous Coronary Intervention (PCI) or other cardiac ablations. (5) Life expectancy \\< 2 years, malignancy, infectious endocarditis, uncontrolled infection, or physiological evidence of cardiac tamponade. (6) Clinical Frailty Scale (CFS) score of 1-3 (not frail) or 7-9 (severely frail/terminally ill). (7) Deemed unsuitable for long-term anticoagulation and/or antiplatelet therapy by the investigator due to bleeding risk, allergies, or other reasons. (8) Current participation in another clinical trial that interferes with this study, excluding mandatory government or purely observational registries. (9) Stroke or transient ischemic attack (TIA) within 60 days prior to randomization. (10) Documented myocardial infarction (NSTEMI or STEMI) within 90 days prior to randomization, regardless of intervention. (11) History of atrial septal defect (ASD) repair or presence of an ASD/Patent Foramen Ovale (PFO) occluder. (12) Presence of a mechanical prosthetic valve in any position. (13) Participants of childbearing potential who are pregnant or planning pregnancy during the study period. (14) Medical or anatomical contraindications to percutaneous catheter-based interventions. (15) Documented NYHA Class IV heart failure. (16) History of surgical left atrial appendage (LAA) closure.\n\nTransthoracic Echocardiography (TTE) Specific Exclusions: (1) Low LVEF: Left ventricular ejection fraction (LVEF) \\< 30%. (2) Presence of pericardial effusion with a circumferential echo-free space \\> 5mm. (3) Presence of high-risk PFO associated with an atrial septal aneurysm (ASA) with an excursion or length \\> 15mm. (4) Presence of high-risk PFO with a large shunt (defined as appearance of microbubbles within 3 cardiac cycles and/or a substantial count of microbubbles). (5) Presence of moderate or severe mitral stenosis (mitral valve area \\< 1.5 cm2).",
+      "min_age": "75 Years",
+      "max_age": null,
+      "sex": "ALL",
+      "eligibility_match_score": 0.2,
+      "reason": "Patient is too young to be eligible (age < 75 years), and has renal impairment which may affect anticoagulation therapy.",
+      "potential_concerns": ""
+    }
+  ],
+  "literature": {
+    "question": "What is known about interactions between Warfarin, Amoxicillin, including mechanism and clinical significance?",
+    "answer": "No relevant literature was found in the knowledge base.",
+    "grounded": false,
+    "cited_sources": [],
+    "all_sources": [],
+    "invalid_citations": []
+  },
+  "report_md": "# Drug Interaction & Clinical Trial Report\n\n**Drugs:** Warfarin, Amoxicillin\n**Condition:** Atrial Fibrillation\n**Patient context:** age: 68, renal function: moderate_impairment\n\n> **Decision-support only.** This report summarizes retrieved FDA label text, published literature and registered trials. It is not medical advice and does not replace clinical judgment.\n\n## Summary\nFor patients with atrial fibrillation, the use of Warfarin and Amoxicillin is associated with a moderate risk level of 3.5/10. The interaction between Warfarin and Amoxicillin is considered minor. Age 68 is an independent risk factor for increased risk, and moderate renal impairment also carries an increased risk.\n\n## Drug Interaction Findings\n- **Warfarin + Amoxicillin** \u2014 severity: **minor** (confidence 0.80)\n  - Mechanism: Amoxicillin and oral anticoagulants may increase the prolongation of prothrombin time.\n  - Clinical note: Taking amoxicillin with oral anticoagulants may prolong prothrombin time, which can increase the risk of bleeding.\n  - Label evidence: \"Abnormal prolongation of prothrombin time (increased international normalized ratio [INR]) has been reported in patients receiving amoxicillin and oral anticoagulants.\"\n  - Source: openfda+llm\n\n## Risk Assessment\n- **Risk level:** moderate\n- **Composite score:** 3.5 / 10\n- **Contributing factors:**\n  - Age 68 is an independent risk factor (\u226565)\n  - Renal function: moderate_impairment\n\nThe risk score of 3.5 is based on the presence of two identified risk factors: Age 68 is an independent risk factor (\u226565) and Renal function: moderate_impairment. This combination of factors contributes to a moderate risk level.\n\n## Matching Clinical Trials\n- **[NCT05353140](https://clinicaltrials.gov/study/NCT05353140)** \u2014 LAAO Versus NOAC in Patients with AF and PCI\n  - Phase: NA | Status: RECRUITING | Eligibility match: 0.50\n  - Why: The patient's renal function is a concern for exclusion criterion 14 (Severe renal insufficiency), but the patient's age and other conditions do not clearly indicate eligibility. Further evaluation is needed.\n  - Possible exclusions: Severe renal insufficiency (CrCl\u226430ml/min)\n- **[NCT05204212](https://clinicaltrials.gov/study/NCT05204212)** \u2014 Left Atrial Appendage Closure in Patients With Non-valvular Atrial Fibrillation and End-stage Chronic KIDNEY Disease\n  - Phase: NA | Status: RECRUITING | Eligibility match: 0.50\n  - Why: Patient's age (68) is within the inclusion criteria, but renal function is not specified as KDOQI stage 5, which is required. Potential concerns: exclusion criteria not fully met due to unclear renal function classification.\n- **[NCT06401616](https://clinicaltrials.gov/study/NCT06401616)** \u2014 Can Patients With Atrial Fibrillation Safely Discontinue Anticoagulant Therapy After Cardiac Surgery? (ATLAAC)\n  - Phase: PHASE4 | Status: RECRUITING | Eligibility match: 0.50\n  - Why: Patient's renal function is moderate impairment, which may trigger exclusion criteria. However, the eligibility criteria text is somewhat vague regarding the specific OAC requirements for patients with renal impairment.\n  - Possible exclusions: Renal impairment (estimated glomerular filtration rate < 30)\n- **[NCT03862859](https://clinicaltrials.gov/study/NCT03862859)** \u2014 The Danish Warfarin-Dialysis Study - Safety and Efficacy of Warfarin in Patients With Atrial Fibrillation on Dialysis\n  - Phase: PHASE4 | Status: RECRUITING | Eligibility match: 0.50\n  - Why: The patient's renal function is not specified as chronic dialysis, and the provided renal function category 'moderate_impairment' is not explicitly mentioned in the eligibility criteria. Therefore, the patient's eligibility status cannot be determined with certainty.\n- **[NCT07441382](https://clinicaltrials.gov/study/NCT07441382)** \u2014 Catheter Ablation Plus LAAO Versus Anticoagulation in Frail Elderly Patients With Atrial Fibrillation\n  - Phase: NA | Status: RECRUITING | Eligibility match: 0.20\n  - Why: Patient is too young to be eligible (age < 75 years), and has renal impairment which may affect anticoagulation therapy.\n\n## Literature Evidence\nNo relevant literature was found in the knowledge base.\n\n> \u26a0\ufe0f This literature answer could not be fully verified against its sources. Treat with caution.\n\n## Validation Notes\n- Literature answer is not fully grounded in its cited sources.\n",
+  "summary": "For patients with atrial fibrillation, the use of Warfarin and Amoxicillin is associated with a moderate risk level of 3.5/10. The interaction between Warfarin and Amoxicillin is considered minor. Age 68 is an independent risk factor for increased risk, and moderate renal impairment also carries an increased risk.",
+  "citations": [
+    {
+      "type": "fda_label",
+      "label": "Warfarin + Amoxicillin (openfda+llm)",
+      "url": ""
+    },
+    {
+      "type": "clinical_trial",
+      "label": "NCT05353140: LAAO Versus NOAC in Patients with AF and PCI",
+      "url": "https://clinicaltrials.gov/study/NCT05353140"
+    },
+    {
+      "type": "clinical_trial",
+      "label": "NCT05204212: Left Atrial Appendage Closure in Patients With Non-valvular Atrial Fibrillation and End-stage Chronic KIDNEY Disease",
+      "url": "https://clinicaltrials.gov/study/NCT05204212"
+    },
+    {
+      "type": "clinical_trial",
+      "label": "NCT06401616: Can Patients With Atrial Fibrillation Safely Discontinue Anticoagulant Therapy After Cardiac Surgery? (ATLAAC)",
+      "url": "https://clinicaltrials.gov/study/NCT06401616"
+    },
+    {
+      "type": "clinical_trial",
+      "label": "NCT03862859: The Danish Warfarin-Dialysis Study - Safety and Efficacy of Warfarin in Patients With Atrial Fibrillation on Dialysis",
+      "url": "https://clinicaltrials.gov/study/NCT03862859"
+    },
+    {
+      "type": "clinical_trial",
+      "label": "NCT07441382: Catheter Ablation Plus LAAO Versus Anticoagulation in Frail Elderly Patients With Atrial Fibrillation",
+      "url": "https://clinicaltrials.gov/study/NCT07441382"
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+      "Literature answer is not fully grounded in its cited sources."
+    ],
+    "checks": {
+      "sections_present": true,
+      "disclaimer_present": true,
+      "summary_present": true,
+      "trial_ids_valid": true,
+      "summary_numbers_supported": true,
+      "summary_risk_level_matches": true,
+      "hard_stop_consistent": true,
+      "summary_drugs_supported": true,
+      "all_interactions_reported": true,
+      "literature_no_fake_citations": true,
+      "literature_sources_verifiable": true
+    }
+  },
+  "validated": true,
+  "report_attempts": 2,
+  "used_fallback_summary": false,
+  "stage_errors": []
+}

@@ -1,0 +1,24 @@
+{
+    "passed": false,
+    "errors": [
+        "Report mentions trial ID(s) not returned by any agent: NCT99999999",
+        "Summary contains number(s) not found in the source data: 9.2, 99999999",
+        "Summary states risk level 'critical' but the computed level is 'elevated'.",
+        "Summary claims a contraindication/hard stop, but none was identified by the risk agent.",
+        "Summary mentions drug name(s) not found in the source data: ciprofloxacin"
+    ],
+    "warnings": [
+        "No literature evidence supplied."
+    ],
+    "checks": {
+        "sections_present": true,
+        "disclaimer_present": true,
+        "summary_present": true,
+        "trial_ids_valid": false,
+        "summary_numbers_supported": false,
+        "summary_risk_level_matches": false,
+        "hard_stop_consistent": false,
+        "summary_drugs_supported": false,
+        "all_interactions_reported": true
+    }
+}

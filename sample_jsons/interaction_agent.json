@@ -1,0 +1,14 @@
+[
+    {
+        "drug_a": "Warfarin",
+        "drug_b": "Amoxicillin",
+        "rxcui_a": "11289",
+        "rxcui_b": "723",
+        "interaction_found": true,
+        "severity": "moderate",
+        "mechanism": "Pharmacodynamic synergism, altered hemostasis, or effects related to antibiotic use impacting INR/prolongation of prothrombin time.",
+        "description": "Warfarin's label lists antibiotics generally as drugs that may increase bleeding risk and require more frequent INR monitoring. Additionally, amoxicillin's label notes that abnormal prolongation of prothrombin time (increased INR) has been reported when coadministered with oral anticoagulants.",
+        "source": "openfda+gemini",
+        "confidence": 0.95
+    }
+]

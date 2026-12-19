@@ -1,0 +1,22 @@
+[
+    {
+        "nct_id": "NCT06696079",
+        "title": "Restarting Early Versus Later Anticoagulation for Chronic Subdural Hematoma With Atrial Fibrillation",
+        "status": "RECRUITING",
+        "phase": [
+            "NA"
+        ],
+        "conditions": [
+            "Chronic Subdural Hematoma",
+            "Atrial Fibrillation (AF)"
+        ],
+        "interventions": [
+            "Early Resumption of Oral Anticoagulation Therapy",
+            "Late Resumption of Oral Anticoagulation Therapy"
+        ],
+        "eligibility_criteria": "Inclusion Criteria:\n\n* Age \u226518 years.\n* Patients with a symptomatic unilateral or bilateral CSDH requiring burr-hole evacuation with drainage (CSDH is predominantly hypodense or isodense on imaging \\[CT/MRI\\]; clinical symptoms attributable to the CSDH; patients with bilaterally operated CSDHs will be treated with the same protocol on both sides and analyzed as a single study participant).\n* Patients that are on an oral anticoagulation medication due to permanent, persistent or paroxysmal spontaneous atrial fibrillation previously known\n* Randomization done within 4 days of the surgery\n\nExclusion Criteria:\n\n* Intraoperative or immediate postoperative hemorrhagic complication\n* CSDH requiring surgical treatment other than burr-hole evacuation (e.g. craniotomy)\n* Prior CSDH surgery within 12 months\n* Cerebrospinal fluid shunt\n* CSDH is in an arachnoid cyst\n* If the operated hematoma is revealed to be a cerebrospinal fluid collection (hygroma)\n* Conditions other than atrial fibrillation that require anticoagulation, including therapeutical dose of low molecular-weight heparin or heparin (for example, pulmonary embolism, deep vein thrombosis, hypercoagulability syndromes)\n* Mechanical heart valve(s)\n* Moderate or severe mitral stenosis (other valvular diseases and biological valves are eligible)\n* Contraindication to anticoagulation medication (for example bleeding disorder, documented high risk of fall \\[e.g. due to severe alcoholism\\], severe thrombocytopenia, severe anemia)\n* Concomitant use of antiplatelet medication\n* Moderate to severe renal insufficiency (creatinine clearance \\<30 ml/min or on dialysis)\n* Not a permanent resident in Finland (for Finnish patients) or not a permanent resident in Region Stockholm (for Swedish patients)",
+        "min_age": "18 Years",
+        "max_age": null,
+        "sex": "ALL"
+    }
+]
